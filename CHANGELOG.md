@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added four Quiet Graphite color variants with shared CSS and coordinated light/dark palettes: Ember, Moss, Azure, and Plum.
+- Added a reproducible generator for the Quiet Graphite variants.
 - Reduced the leading padding of Lunar Graphite conversation rows in the folder sidebar layout so more of each title fits.
 - Added a generator for the light and dark Quiet Graphite theme based on the T3 Skins original. It restores Glass opacity on the composer and native glass surfaces and adds the compact text model picker.
 - Added the customized Quiet Graphite JSON for direct import.

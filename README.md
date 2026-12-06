@@ -15,6 +15,18 @@ Each importable JSON file contains the complete color roles and CSS for one them
 - **Lunar Graphite** — `themes/lunar-graphite.json`
 - **Graphite Sage** — `themes/graphite-sage.json`
 - **Quiet Graphite** (light and dark) — [theme JSON](themes/quiet-graphite.json)
+- **Quiet Graphite Ember** — `themes/quiet-graphite-ember.json`, a warm copper and clay accent system.
+- **Quiet Graphite Moss** — `themes/quiet-graphite-moss.json`, a muted sage and olive accent system.
+- **Quiet Graphite Azure** — `themes/quiet-graphite-azure.json`, a cool steel-blue accent system.
+- **Quiet Graphite Plum** — `themes/quiet-graphite-plum.json`, a restrained plum and mauve accent system.
+
+The four Quiet Graphite variants share the original theme's CSS layer, glass-opacity behavior, compact model picker, slim composer footer, and changed-files summary. Their surfaces, borders, controls, code areas, and semantic accents are recolored as coordinated light and dark pairs.
+
+To regenerate the variants after updating `quiet-graphite.json`, run this from the repository root with Node.js 18 or later:
+
+```sh
+node themes/quiet-graphite-variants.mjs
+```
 
 ## Quiet Graphite
 
