@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Reduced Quiet Graphite folder-sidebar thread indentation to 1.4375rem so thread titles get more room.
 - Fixed Quiet Graphite model picker overlap on the desktop composer: footer controls now anchor to the composer main surface so the picker sits below the input border.
 - Added four Quiet Graphite color variants with shared CSS and coordinated light/dark palettes: Ember, Moss, Azure, and Plum.
 - Added a reproducible generator for the Quiet Graphite variants.

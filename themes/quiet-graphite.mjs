@@ -15,6 +15,11 @@ const edits = [
     "    }",
     "  }",
     "}",
+    "",
+    "/* Reduce the folder sidebar indent so thread titles get more room. */",
+    "[data-thread-item] [data-sidebar-row][data-testid=\"sidebar-row-folder\"] {",
+    "  padding-inline-start: 1.4375rem !important;",
+    "}",
   ] },
   { line: 833, remove: 1, add: [
     "    --studio-tooltip-surface: var(--app-theme-surface-overlay, var(--card));",
