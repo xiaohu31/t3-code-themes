@@ -6,6 +6,16 @@ const upstreamSha256 = "c46f795a1086f3f7c997baab64cba138165313a202ac40f6ca7e7b87
 
 // Source CSS locations are one-based and listed from bottom to top.
 const edits = [
+  { line: 99999, remove: 0, add: [
+    "/* Anchor the desktop footer controls to the composer main surface so the model picker sits below the composer border. */",
+    "@media (hover: hover) and (pointer: fine) {",
+    "  @container composer-surface (min-width: 34rem) {",
+    "    [data-chat-composer-footer] [data-chat-composer-actions=\"right\"]:has(> [data-chat-composer-footer-controls]) {",
+    "      position: static;",
+    "    }",
+    "  }",
+    "}",
+  ] },
   { line: 833, remove: 1, add: [
     "    --studio-tooltip-surface: var(--app-theme-surface-overlay, var(--card));",
   ] },

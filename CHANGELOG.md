@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Fixed Quiet Graphite model picker overlap on the desktop composer: footer controls now anchor to the composer main surface so the picker sits below the input border.
 - Added four Quiet Graphite color variants with shared CSS and coordinated light/dark palettes: Ember, Moss, Azure, and Plum.
 - Added a reproducible generator for the Quiet Graphite variants.
 - Reduced the leading padding of Lunar Graphite conversation rows in the folder sidebar layout so more of each title fits.
